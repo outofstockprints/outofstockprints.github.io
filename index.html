@@ -86,9 +86,9 @@ html[lang=tr] [data-en]{display:none}
 </header>
 
 <section class="hero">
-  <h1>Real life.<br>Overbranded. <span class="stamp">never out of stock</span></h1>
-  <p data-en>Advertising runs on stock photos: smiling teams, perfect coffee, faces nobody knows. OUT OF STOCK flips it. It takes real Istanbul life and dresses it in brands it never asked for. The idea is human, the frames are AI. None of it happened, all of it feels familiar. You won't find these in any image bank. They're out of stock.</p>
-  <p data-tr>Reklam dünyası stok görsellerle döner: gülümseyen ekipler, kusursuz kahveler, kimsenin tanımadığı yüzler. OUT OF STOCK tam tersini yapıyor. İstanbul'un gerçek hayatını alıp üstüne hiç istemediği markaları giydiriyor. Fikir insanın, kareler yapay zekânın. Hiçbiri yaşanmadı ama hepsi tanıdık. Bu kareler hiçbir görsel bankasında yok. Stokta yok.</p>
+  <h1 lang="en">Real life.<br>Overbranded. <span class="stamp">never out of stock</span></h1>
+  <p data-en>Advertising runs on stock photos: smiling families, clean faces, perfect smiles. Nobody's life looks like that. OUT OF STOCK flips it. It takes real Istanbul life and dresses it in brands it never asked for. The idea is human, the frames are AI. None of it happened, all of it feels familiar. You won't find these in any image bank. They're out of stock.</p>
+  <p data-tr>Reklam dünyası stok görsellerle döner: gülümseyen aileler, temiz yüzler, mükemmel gülüşler. Kimsenin hayatı böyle değil. OUT OF STOCK tam tersini yapıyor. İstanbul'un gerçek hayatını alıp üstüne hiç istemediği markaları giydiriyor. Fikir insanın, kareler yapay zekânın. Hiçbiri yaşanmadı ama hepsi tanıdık. Bu kareler hiçbir görsel bankasında yok. Stokta yok.</p>
   <div class="perks">
     <span data-en>Made with AI</span><span data-tr>Yapay zekâyla üretildi</span>
     <span data-en>Instant download</span><span data-tr>Anında indirme</span>
@@ -149,7 +149,7 @@ function render(cat){
     var shop='https://www.shopier.com/borisborisboris/'+s.shopier+'?'+utm(s.id);
     var el=document.createElement('article');el.className='card';
     el.innerHTML='<div class="img"><img loading="lazy" src="https://i.etsystatic.com/56821021/r/il/'+s.img+'" alt="'+esc(s.name)+' wall art set"><span class="count">'+s.n+' prints</span></div>'+
-      '<div class="body"><h2>'+esc(s.name)+'</h2><div class="tag"><span data-en>'+esc(s.en)+'</span><span data-tr>'+esc(s.tr)+'</span></div>'+
+      '<div class="body"><h2 lang="en">'+esc(s.name)+'</h2><div class="tag"><span data-en>'+esc(s.en)+'</span><span data-tr>'+esc(s.tr)+'</span></div>'+
       '<div class="price">'+s.try.toLocaleString('tr-TR')+' TL</div>'+
       '<div class="buy"><a class="etsy" href="'+etsy+'" target="_blank" rel="noopener" data-set="'+s.id+'" data-store="etsy">Etsy <small data-en>worldwide</small><small data-tr>yurt dışı</small></a>'+
       '<a class="shopier" href="'+shop+'" target="_blank" rel="noopener" data-set="'+s.id+'" data-store="shopier">Shopier <small data-en>Türkiye</small><small data-tr>Türkiye</small></a></div></div>';
